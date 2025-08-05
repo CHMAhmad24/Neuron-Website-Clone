@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .main {
+            width: 90%;
+            height: 70vh;
+            background-color: red;
+            margin: 80px auto;
+            overflow: hidden;
+        }
+
+        .slide {
+            width: max-content;
+            height: 100%;
+            border: 1px solid #000;
+            animation: slider 40s linear infinite;
+        }
+
+        @keyframes slider {
+            0% {
+                margin-left: 0%;
+            }
+
+            7.69% {
+                margin-left: 0%;
+            }
+
+            15.38% {
+                margin-left: -33.3%;
+            }
+
+            23.07% {
+                margin-left: -33.3%;
+            }
+
+            30.76% {
+                margin-left: -66.6%;
+            }
+
+            38.45% {
+                margin-left: -66.6%;
+            }
+
+            46.14% {
+                margin-left: -100%;
+            }
+
+            53.83% {
+                margin-left: -100%;
+            }
+
+            61.52% {
+                margin-left: -133.3%;
+            }
+
+            69.21% {
+                margin-left: -133.3%;
+            }
+
+            76.9% {
+                margin-left: -166.6%;
+            }
+
+            84.59% {
+                margin-left: -166.6%;
+            }
+
+            92.28% {
+                margin-left: -200%;
+            }
+
+            100% {
+                margin-left: -200%;
+            }
+        }
+
+        .cards {
+            width: 380px;
+            height: 100%;
+            background-color: black;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="slide">
+            <div class="cards"></div>
+            <div class="cards"></div>
+            <div class="cards"></div>
+            <div class="cards"></div>
+            <div class="cards"></div>
+            <div class="cards"></div>
+            <div class="cards"></div>
+            <div class="cards"></div>
+            <div class="cards"></div>
+        </div>
+    </div>
+</body>
+
+</html>

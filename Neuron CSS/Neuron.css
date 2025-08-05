@@ -1,0 +1,557 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins , sans-serif;
+}
+/* ################################ utility classes ################################ */
+#color_white{
+    color: #FFFF;
+}
+#color_blue{
+    color: #01A0F9;
+}
+#color_green{
+    color: #09c778;
+}
+/* ################################ navbar ################################ */
+.navbar{
+    width: 87.5%;
+    height: 9.5vh;
+    font-size: 15px;
+    background: transparent;
+    margin: auto;
+    margin-bottom: 2px solid blue;
+}
+.navbar .navbar_text{
+    height: 100%;
+    width: 35%;
+    padding-top: 15px;
+    float: left;
+}
+.navbar .navbar_text a{
+    margin-left: 5px;
+    text-decoration: none;
+}
+.email{
+    display: inline-block;
+    vertical-align: top;
+}
+.phone{
+    display: inline-block;
+    vertical-align: top;
+    width: 40%;
+    margin-left: 5%;
+}
+.phone i{
+    font-size: 12px;
+}
+.navbar_icons{
+    float: right;
+    width: 11.5%;
+    margin-right: -1%;
+    padding-top: 18px;
+}
+.navbar_icons i{
+    font-size: 14px;
+    cursor: pointer;
+    margin: 0px 7px;
+    color: #FFFF;
+}
+.email span:hover , .phone span:hover{
+    transition: 0.5s;
+    color: lightblue;
+}
+.navbar_icons i:hover{
+    transition: 0.5s;
+    color: lightblue;
+}
+/* ################################ navbar_2 ################################ */
+.navbar_2{
+    width: 100%;
+    height: 11.5vh;
+    position: sticky;
+    top: 0;
+    background-image: url(https://demo.auburnforest.com/html/neuron/demo/images/slider/h1-s1.jpg);
+    padding-top: 20px;
+}
+.navbar_2 img{
+    border: 1px solid snow;
+    margin-left: 6.25%;
+    display: inline;
+    vertical-align: top;    
+}
+.nav_menu{
+    margin-left: 19%;
+    display: inline-block;
+    vertical-align: top;
+}
+.navbar_2 ul li{
+    list-style: none;
+    display: inline;
+    margin-right: 30px;
+}
+.navbar_2 ul li a{
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #FFFF;
+}
+.navbar_2 ul li a:hover{
+    transition: 0.7s;
+    color: lightgray;
+}
+.nav_icons{
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 30px;
+    color: #FFFF;
+}
+.nav_icons i{
+    font-size: 14px;
+}
+.nav_icons a{
+    margin-right: 30px;
+    text-decoration: none;
+    color: #FFFF;
+}
+/* ################################ page1 ################################ */
+.page1{
+    width: 100%;
+    height: 142vh;
+    margin-top: -25vh;
+    border-top: 1px solid black;
+    background-image: url(https://demo.auburnforest.com/html/neuron/demo/images/slider/h1-s1.jpg);
+}
+.page1 .discription_box{
+    margin-top: 24%;
+    margin-left: -32%;
+    width: 45%;
+    height: 35%;
+    /* border: 2px solid snow; */
+    display: inline-block;
+    vertical-align: left;
+}
+.page1 .discription_box h1{
+    text-align: left;
+    font-size: 48px;
+    line-height: 58px;
+    font-weight: 600;
+}
+.page1 .discription_box p{
+    margin-top: 20px;
+    text-align: left;
+    font-size: 21px;
+    font-weight: 400;
+    
+}
+/* ################################ page1 Buttons ################################ */
+.page1 .discription_box .buttons{
+    margin-top: 40px;
+    display: inline-block;
+    vertical-align: top;
+    font-size: 16px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 50px;
+    padding: 12px 36px;
+    text-transform: uppercase;
+}
+.button1{
+    border: none;
+    width: 170px;
+    color: #01A0F9;
+    /* background-color: #FFFF; */
+}
+.button2{
+    background: none;
+    color: #FFFF;
+    width: 155px;
+    margin-left: 15px;
+    border: 1px solid #FFFF;
+}
+.button1:hover{
+    transition: 0.4s;
+    background: none;
+    border: 1px solid #FFFF;
+    color: #FFFF;
+}
+.button2:hover{
+    transition: 0.4s;
+    background-color: #FFFF;
+    border: none;
+    color: #01A0F9;
+}
+/* ################################ Robot ################################ */
+.Robot{
+    display: inline-block;
+    vertical-align: top;
+    width: 22%;
+    height: 55%;
+    margin-top: 15%;
+    margin-left: -5px;
+    animation: Robot 2.7s ease-in infinite alternate;
+    background-image: url(https://demo.auburnforest.com/html/neuron/demo/images/slider/sl1-ly1.png);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+}
+@keyframes Robot{
+    form{
+        margin-top: 10%;
+    }
+    to{
+        margin-top: 17%;
+    }
+}
+.image2{
+    display: inline-block;
+    vertical-align: top;
+    /* border: 2px solid snow; */
+    width: 23%;
+    height: 41%;
+    margin-top: 25.7%;
+    margin-right: -11.5%;
+    background-image: url(https://demo.auburnforest.com/html/neuron/demo/images/slider/sl1-ly2.png);
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+}
+/* ################################ page2 ################################ */
+.page2{
+    width: 100%;
+    height: 128.7vh;
+    padding: 100px 0% 100px 6%;
+    background-color: lightpink;
+}
+.courses{
+    display: inline-block;
+    vertical-align: top;
+    width: 23.35%;
+    height: 95.71%;
+}
+.courses2{
+    margin-left: 35px;
+    margin-top: 100px;
+}
+.course_boxes{
+    width: 100%;
+    height: 39.3%;
+    margin: auto;
+    margin-bottom: 40px;
+    background-color: #FFFF;
+    border-radius: 10px;
+}
+.course_boxes:hover{
+    background: linear-gradient(-41deg, #09c778, #01a0f9);
+}
+.course_discription{
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 120px;
+    margin-left: 50px;
+    width: 40%;
+    height: 70.7%;
+    text-align: left;
+}
+.course_discription h1{
+    font-weight: 600;
+    font-size: 35px;
+    line-height: 45px;
+    text-align: left;
+}
+.underline{
+    margin-top: -85px;
+    height: 10px;
+    width: 34%;
+    background: linear-gradient(40deg,#01A0F9 , #09c778);
+}
+.course_discription .first_paragraph{
+    color: #666666;
+    margin-top: 70px;
+}
+.course_discription .second_paragraph{
+    color: #666666;
+    margin-top: 10px;
+}
+.course_discription a{
+    text-decoration: none;
+    color: #FFFF;
+}
+.courses_button{
+    width: 181.45px;
+    height: 50px;
+    background: linear-gradient(45deg,#01A0F9,#09c778);
+    text-align: center;
+    padding: 14px;
+    border-radius: 55px;
+    margin-top: 40px;
+    transition: 0.5s;
+}
+.courses_button:hover{
+    transition: 0.5s;
+    background: linear-gradient(-45deg,#01A0F9,#09c778);
+}
+.course_boxes img{
+    width: 100%;
+    height: 14vh;
+}
+/* ################################ page3 ################################ */
+.page3{
+    width: 100%;
+    height: 100vh;
+    padding: 100px 75px;
+    /* background-color: lightblue; */
+}
+.textarea{
+    margin-top: -40px;
+    width: 50%;
+    height: 110%;
+    float: left;
+}
+.page3 img{
+    margin-top: -70px;
+    width: 48.5%;
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    float: right;
+}
+.page3 .textarea h1{
+    font-size: 35px;
+    line-height: 45px;
+    color: #333333;
+}
+.underline2{
+    margin-top: -60px;
+    height: 10px;
+    width: 28%;
+    background: linear-gradient(40deg,#01A0F9 , #09c778);
+}
+.textarea .paragraph{
+    height: 60%;
+    margin-top: 75px;
+    flex-direction: column;
+    display: flex;
+    justify-content: space-evenly;
+    color: #666666;
+}
+.page3 .textarea .courses_button{
+    margin-top: 0px;
+}
+.page3 .textarea a{
+    text-decoration: none;
+    color: #FFFF;
+}
+.video_button{
+    width: 50px;
+    height: 50px;
+    font-size: 50px;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: -50px;
+    margin-left: 35%;
+    border-radius: 50%;
+    /* background: linear-gradient(-41deg,#01A0F9 , #09c778); */
+}
+/* ################################ page4 ################################ */
+.page4{
+    width: 100%;
+    height: 52vh;
+    padding: 70px;
+    background: linear-gradient(1deg,#01A0F9 , #09c778);
+}
+.page4 .image_box{
+    display: inline-block;
+    vertical-align: top;
+    width: 20%;
+    height: 100%;
+    margin-left: 4%;
+    text-align: center;
+    color: #FFFF;
+    background-repeat: no-repeat;
+    background-image: url(https://demo.auburnforest.com/html/neuron/demo/images/counter/count-shape.png);
+}
+.page4 .image_box h1{
+    font-size: 35px;
+    margin-top: 40px;
+}
+/* ################################ page5 ################################ */
+.page5{
+    width: 100%;
+    height: 200vh;
+    padding: 90px 50px 0px 50px;
+    margin-bottom: -40px;
+    background-color: aliceblue;
+}
+.page5 h1 , .page6 h1{
+    text-align: center;
+    font-size: 35px;
+    color: #333333;
+}
+.page5 .underline , .page6 .underline{
+    margin: auto;
+    width: 12%;
+    margin-top: -20px;
+    margin-bottom: 40px;
+}
+.page5 .discription_box{
+    display: inline-block;
+    vertical-align: top;
+    margin: 34px;
+    border-radius: 15px;
+    width: 27.2%;
+    height: 35.3%;
+    background-color: beige;
+    cursor: pointer;
+}
+.page5 .discription_box5{
+    height: 38%;
+}
+.page5 .discription_box:hover{
+    transition: 1s;
+    background-color: #09c778;
+}
+.page5 .discription_box:hover h1{
+    transition: 1s;
+    color: #FFFF;
+}
+.page5 .discription_box:hover p{
+    transition: 1s;
+    color: #FFFF;
+}
+.page5 .discription_box_image{
+    width: 100%;
+}
+.page5 .discription_box_image img{
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+.page5 .discription_box h1{
+    margin-top: 35px;
+    color: #333333;
+    font-size: 20px;
+}
+.page5 .discription_box p{
+    margin-top: 20px;
+    color: #666666;    
+    font-size: 15px;
+    text-align: center;
+}
+/* ################################ page6 ################################ */
+.page6{
+    width: 100%;
+    height: 150vh;
+    padding-top: 90px;
+    background-color: coral;
+}
+.page6 h1{
+    text-align: center;
+    font-weight: 600;
+}
+.slider_box{
+    width: 88%;
+    height: 63vh;
+    margin: auto;
+    margin-top: 50px;
+    overflow: hidden;
+}
+.slider{
+    width: max-content;
+    height: 100%;
+    animation: slider_move 50s ease infinite;
+}
+.cards{
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 41px;
+    border-radius: 5px;
+    width: 340px;
+    height: 100%;
+    background-image: url(https://demo.auburnforest.com/html/neuron/demo/images/project/2.jpg);
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    cursor: pointer;
+    overflow: hidden;
+}
+.cards h1{
+    color: green;
+    margin-top: 110%;
+    opacity: 0;
+    font-size: 24px;
+    text-align: left;
+    margin-left: 15px;
+}
+.cards4{
+    background-image: url(https://demo.auburnforest.com/html/neuron/demo/images/project/3.jpg);
+    opacity: 2;
+}
+#RGB_Color{
+    background-color: linear-gradient(-40deg , #01A0F9 , #09c778);
+    opacity: 0.2;
+}
+.cards:hover h1{
+    transition: 0.7s;
+    margin-top: 97%;
+    opacity: 1;
+}
+@keyframes slider_move {
+    0% {
+        margin-left: 0px;
+    }
+
+    7.69% {
+        margin-left: 0px;
+    }
+
+    15.38% {
+        margin-left: -387px;
+    }
+
+    23.07% {
+        margin-left: -387px;
+    }
+
+    30.76% {
+        margin-left: -773px;
+    }
+
+    38.45% {
+        margin-left: -773px;
+    }
+
+    46.14% {
+        margin-left: -1158px;
+    }
+
+    53.83% {
+        margin-left: -1158px;
+    }
+
+    61.52% {
+        margin-left: -1543px;
+    }
+
+    69.21% {
+        margin-left: -1543px;
+    }
+
+    76.9% {
+        margin-left: -1928px;
+    }
+
+    84.59% {
+        margin-left: -1928px;
+    }
+
+    92.28% {
+        margin-left: -2322px;
+    }
+
+    100% {
+        margin-left: -2322px;
+    }
+}
